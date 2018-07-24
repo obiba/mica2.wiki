@@ -264,6 +264,34 @@ Given two sets S1 and S2, the following expressions describe all the disjoint su
 | S1 - S2   | and(in(sets,S1),out(sets,S2)) | diff(S1,S2)  |
 | S2 - S1   | and(in(sets,S2),out(sets,S1)) | diff(S2,S1)  |
 
+Given three sets S1, S2 and S3 the following expressions describe all the disjoint sub-sets (and the union of all):
+
+| Operation        | RQL                                       | Set RQL               |
+| ---------------- | ----------------------------------------- | --------------------- |
+| S1 U S2 U S3     | in(sets,(S1,S2,S3))                       | union(S1,S2,S3)       |
+| S1 ∩ S2 ∩ S3     | and(in(sets,S1),in(sets,S2),in(sets,S3))  | inter(S1,S2,S3)       |
+| ( S1 ∩ S2 ) - S3 | and(in(sets,S1),in(sets,S2),out(sets,S3)) | diff(inter(S1,S2),S3) |
+| ( S2 ∩ S3 ) - S1 | and(out(sets,S1),in(sets,S2),in(sets,S3)) | diff(inter(S2,S3),S1) |
+| ( S1 ∩ S3 ) - S2 | and(in(sets,S1),out(sets,S2),in(sets,S3)) | diff(inter(S1,S3),S2) |
+| S1 - ( S2 U S3 ) | and(in(sets,S1),out(sets,(S2,S3)))        | diff(S1,union(S2,S3)) |
+| S2 - ( S1 U S3 ) | and(in(sets,S2),out(sets,(S1,S3)))        | diff(S2,union(S1,S3)) |
+| S3 - ( S1 U S2 ) | and(in(sets,S3),out(sets,(S1,S2)))        | diff(S3,union(S1,S2)) |
+
+All these subset expressions can be transated a ES boolean queries (using must and must not statements).
+
+These sub-sets can be represented using a [Venn Diagram](https://en.wikipedia.org/wiki/Venn_diagram) where each disjoint sub-set has a count and can be selected:
+
+[[images/document-sets-venn.png]]
+
+The result of selecting several sub-set expressions makes the union of these sub-sets.
+
+For more than three sets, the list of all the expressions describing the sub-sets is too long and it can hardly be represented with a venn diagram. Then the graphical representation of the variable sets composition will be limited to a maximum of three sets. In order to allow more than three sets management, the result of the composition can be saved as a set (which can be composed with other sets and so on).
+
+[[images/document-sets-op.png]]
+
+Saving a subset (or a union of subsets) requires a name to be provided by the user.
+
+
 ## Test/Demo Plan
 
 *How can the feature be tested or demonstrated. It is important to describe this in fairly great details so anyone can perform the demo or test.*
