@@ -30,16 +30,16 @@ Server and (js) client.
 
 #### Set
 
-A document (variables etc.) set is a set of documents that is: 
+A document (variables etc.) set is a set of documents that is:
 
 * explicitly described by an enumerated list of variable identifiers OR described by a composition of several sets
 * associated to a user
 * uniquely identified
 * described by a human readable name
 
-Despite it would be very convenient to store the document set on client side, due to the limit of the browser database the documents set must always be persisted on server side (even for anonymous users) and the client will only handle the sets meta information (name, number of documents etc.). Document set operations are also performed on server side: union, intersection, complement, export etc. 
+Despite it would be very convenient to store the document set on client side, due to the limit of the browser database the documents set must always be persisted on server side (even for anonymous users) and the client will only handle the sets meta information (name, number of documents etc.). Document set operations are also performed on server side: union, intersection, complement, export etc.
 
-
+[[images/document-sets-uml.png]]
 
 ### Web Services
 
