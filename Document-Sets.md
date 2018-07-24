@@ -59,11 +59,11 @@ When a document is indexed (after a dataset has been updated for instance), the 
 
 In case some documents have been removed (after a document update), the count of documents in a set must be extracted from the document index (not from the MongoDB object).
 
-#### Set Operation
+#### Set Operation
 
 A set operation is a list of set compositions. These compositions are expressed by a RQL query string.
 
-#### Composed Set
+#### Composed Set
 
 A composed set is automatically created (and persisted in MongoDB within a Set Operation) when user is making operations on sets. The composed sets does not list explicitly the identifiers of the associated documents; instead of that it provides:
 
@@ -82,7 +82,7 @@ is developped before being submitted to the search engine as:
 and(in(sets,S1),in(sets,S2))
 ```
 
-#### Cart
+#### Cart
 
 The cart can contain sets of documents with different types.
 
