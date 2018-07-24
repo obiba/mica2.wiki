@@ -90,7 +90,7 @@ Documents can be added to the cart when browsing the repository (network/study/d
 
 ### Actions
 
-#### Creation
+#### Creation
 
 A document set can be created by:
 
@@ -99,7 +99,7 @@ A document set can be created by:
 * composing several document sets,
 * importing a list of document identifiers.
 
-#### Operation
+#### Operation
 
 Several document sets can be composed. Result of this operation can be used to:
 
@@ -120,19 +120,19 @@ The set documents statements can be described in RQL:
 * diff(S1,union(S2,S3))
 * etc.
 
-#### Download
+#### Download
 
 The document set can be downloaded in a CSV/TSV file.
 
-#### Export
+#### Export
 
 The list of the document identifiers of the set can be downloaded.
 
-#### Import
+#### Import
 
 A file containing the document identifiers can be uploaded to build a new enumerated document set.
 
-#### Deletion
+#### Deletion
 
 A document set can be deleted.
 
@@ -154,17 +154,17 @@ Some REST resources to manage variable sets.
 | DELETE /variables/sets/operation/xxx                 | Delete a set operation |
 | POST /variables/sets?name=xxx                        | Create a variable set from: a variable RQL query, or a set RQL query (to compose variable sets), or a cart identifier. Name can be empty (this makes a variable cart). Current user is automatically associated to the set. |
 | POST /variables/sets/_import?name=xxx                | Create a variable set by uploading a CSV/TSV file containing variable identifiers (in the first column) |
-| GET /variables/set/<id>                              | Get a variable set meta-data |
-| GET /variables/set/<id>/_list?offset=0&limit=20      | Page on variables of a set |
-| GET /variables/set/<id>/_export	                     | Download the variable identifiers list |
-| GET /variables/set/<id>/_download                    | Download the variable list of a set as a CSV/TSV file |
-| POST /variables/set/<id>/variables                   | Add variables from: a variable RQL query, or a set RQL query (to compose variable sets), or a list of variable identifiers |
-| DELETE /variables/set/<id>/variables                 | Delete all variables of the set. |
-| POST /variables/set/<id>/variables/_delete           | Delete a specified list of variables. |
-| PUT /variables/set/<id>?name=xxx                     | Update/set the name of the variable set. If the variable set has no name, it is a cart and the current user name is also applied. |
-| PUT /variables/set/<id>/_delete                      | Mark the variable set for removal. |
-| DELETE /variables/set/<id>/_delete                   | Unmark the variable set for removal. |
-| DELETE /variables/set/<id>                           | Delete a variable set (forced). All set operations in which the set is involved will be deleted as well. |
+| GET /variables/set/*id*                              | Get a variable set meta-data |
+| GET /variables/set/*id*/_list?offset=0&limit=20      | Page on variables of a set |
+| GET /variables/set/*id*/_export	                     | Download the variable identifiers list |
+| GET /variables/set/*id*/_download                    | Download the variable list of a set as a CSV/TSV file |
+| POST /variables/set/*id*/variables                   | Add variables from: a variable RQL query, or a set RQL query (to compose variable sets), or a list of variable identifiers |
+| DELETE /variables/set/*id*/variables                 | Delete all variables of the set. |
+| POST /variables/set/*id*/variables/_delete           | Delete a specified list of variables. |
+| PUT /variables/set/*id*?name=xxx                     | Update/set the name of the variable set. If the variable set has no name, it is a cart and the current user name is also applied. |
+| PUT /variables/set/*id*/_delete                      | Mark the variable set for removal. |
+| DELETE /variables/set/*id*/_delete                   | Unmark the variable set for removal. |
+| DELETE /variables/set/*id*                           | Delete a variable set (forced). All set operations in which the set is involved will be deleted as well. |
 
 ### UI Mockups
 
