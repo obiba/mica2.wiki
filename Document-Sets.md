@@ -179,7 +179,7 @@ Or it can be directly saved from the search result:
 * save results as a document set,
 * manage/compose document sets.
 
-#### Permissions
+#### Permissions
 
 All the functionalities (using cart, saving sets and making operations on them) are available to anyone, i.e. no need to be authenticated to access to variable sets resources of the server.
 
@@ -189,7 +189,7 @@ Additional portal menus are needed to give access to the cart (with dynamic item
 
 [[images/document-sets-menus.png]]
 
-#### Search Result to Cart
+#### Search Result to Cart
 
 When searching for variables using various variable / dataset / study /network criteria, the resulting list of variables can currently be downloaded. It should also be possible to add the variables to the cart.
 
@@ -197,7 +197,7 @@ Variables can be selected individually (across pages). If none is selected all t
 
 [[images/document-sets-search.png]]
 
-#### Document Cart
+#### Document Cart
 
 A cart is a set without a name. It should be possible for an anonymous user to create and update its content (affects server side). Then in order to prevent conflicts beteen carts from various anonymous user, the identifier of the cart is to be persisted in the browser. The local storage of the browser will be used for that purpose.
 
