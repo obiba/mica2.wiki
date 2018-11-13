@@ -4,7 +4,7 @@ Searching variables/datasets/studies/networks is the first step in the data expl
 
 Adding documents to a cart and saving them in sets are features available to anyone, i.e. authentication is not required.
 
-See also [GDC Save Sets Specification As An Example](file:///home/marcon/T%C3%A9l%C3%A9chargements/MICA/GDC-Save-Sets-Specification-As-An-Example_44269589.html).
+See also [GDC](https://portal.gdc.cancer.gov/exploration) custom [Sets User Guide](https://docs.gdc.cancer.gov/Data_Portal/Users_Guide/Custom_Set_Analysis/).
 
 ## Rational
 
