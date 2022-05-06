@@ -1,6 +1,4 @@
-## Mica 5.0 Upgrade Notes
-
-### Summary 
+## Summary 
 To account for the new harmonization standards put forward by [Maelstrom Research](https://www.maelstrom-research.org), upgrading to Mica 5.0 requires a few preparations to ensure proper installation and data integrity.
 
 Before following the steps described below it is **strongly** recommended that the administrators have a restorable backup of Mica and its database. If a staging server is available, administrators should do the upgrade on this server before replicating it on the production server.
@@ -15,24 +13,24 @@ The main changes in Mica 5.0 are:
 
 > To reduce data integrity and website routing errors the name changes are merely at the UI level, the database entities are not changed.
 
-### Upgrading an existing installation of Mica
+## Upgrading an existing installation of Mica
 
-#### Backups:
+### Backups:
 Administrators are free to choose their backup techniques; below are the items that should be considered:
 
 - Mica database
 - Mica Home folders under `/var/lib/mica2`
 
-#### Mica's Upgrade Script
+### Mica's Upgrade Script
 
 The new Mica installation automatically adds the new fields required by the Maelstrom Standards to the new `Harmonization Initiative` and `Harmonization Protocol` configurations, namely, the `Schema`s and `Definition`s found under `Administration / Harmonization Initiative Configuration` and `Administration / Harmonization Protocol Configuration`. 
 
 Any data associated with the old mandatory `populations` field will be migrated to the new custom `populations` field. Similarly, all custom fields associated with a `Population` will be migrated to the new custom field `populationModel`. Both of these fields can be found under `Administration / Harmonization Initiative Configuration`.
 
-#### Harmonization Initiative
+### Harmonization Initiative
 As mentioned above `populations` and `harmonizationDesign` fields are no longer part of the new standards and are now considered obsolete. Mica administrators can remove these fields from their Mica installation by using the [Harmonization Initiative Cleanup Script](https://github.com/maelstrom-research/initiative-cleanup).
 
-#### Update the `Harmonization Initiative` public (website) page
+### Update the `Harmonization Initiative` public (website) page
 The administrator must be familiar with [Public Pages Configuration](https://micadoc.obiba.org/en/latest/admin/pub-configuration.html?highlight=public%20pages) before proceeding.
 
 In case `populations` and `harmonizationDesign` are to be kept, the following instructions describe how to add them to the Mica public pages:
