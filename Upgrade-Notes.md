@@ -1,11 +1,11 @@
-## Mica 4.7 Upgrade Notes
+## Mica 5.0 Upgrade Notes
 
 ### Summary 
-To account for the new harmonization standards put forward by [Maelstrom Research](https://www.maelstrom-research.org), upgrading to Mica 4.7 requires a few preparations to ensure proper installation and data integrity.
+To account for the new harmonization standards put forward by [Maelstrom Research](https://www.maelstrom-research.org), upgrading to Mica 5.0 requires a few preparations to ensure proper installation and data integrity.
 
 Before following the steps described below it is **strongly** recommended that the administrators have a restorable backup of Mica and its database. If a staging server is available, administrators should do the upgrade on this server before replicating it on the production server.
 
-The main changes in Mica 4.7 are:
+The main changes in Mica 5.0 are:
 
 - Renaming of `Harmonization Study` to `Harmonization Initiative`.
 - Addition of new fields to better describe a `Harmonization Initiative`.
